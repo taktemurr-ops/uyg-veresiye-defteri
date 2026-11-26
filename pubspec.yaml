@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 92b51dd7d47c300d3611c448b5474fca5f793f2a
+      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
   finans_motoru:
     git:
       url: https://github.com/taktemurr-ops/finans-motoru
-      ref: main
+      ref: b5d24e30bc764de5a157e12283c1ce657be6e52f
 
 dev_dependencies:
   flutter_test:
